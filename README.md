@@ -66,14 +66,3 @@ SHA-256 ручной копии:
 ```text
 4c5054e4efe28569c03e63e38b300dad8e4e2180b67939147a0e6fd844ccc8b4
 ```
-
-## Расписание
-
-В `crontab` пользователя `student` установлен ежедневный запуск в 03:00 MSK:
-
-```cron
-SHELL=/bin/bash
-0 3 * * * /bin/bash "$HOME/pm07/cron-entry.sh" >> "$HOME/pm07/logs/cron.log" 2>&1
-```
-
-Для запуска должны быть включены Docker и учебный контейнер.
