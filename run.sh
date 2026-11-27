@@ -9,10 +9,6 @@ trap 'rc=$?; log ERROR "exit=$rc line=$LINENO"; exit "$rc"' ERR
 source "$WORK/config.env"
 STAMP="$(date +%Y%m%d_%H%M%S)_$$"
 export PGPASSFILE="$AUTH"
-db_query() {
-    "$CLIENT" -X -w -h "$DB_HOST" -p "$DB_PORT" -U admin -d "$DB" \
-        -v ON_ERROR_STOP=1 -A -t -c "$1"
-}
 dump_db() {
     "$DUMP" -w -h "$DB_HOST" -p "$DB_PORT" -U admin -d "$DB" \
         -Fc -Z 6 -f "$1"
@@ -23,7 +19,7 @@ run_task() {
     test -s "$file"
     "$RESTORE" --list "$file" > "$file.toc.txt"
     log INFO "custom_archive=$file"
-    # Individual addition: sidecar SHA-256 and immediate integrity check.
+    # Дополнение: сохранить SHA-256 и проверить архив.
     if [[ "$CHECKSUM" == "1" ]]; then
         (cd -- "$(dirname -- "$file")" && sha256sum -- "$(basename -- "$file")" > "$(basename -- "$file").sha256")
         (cd -- "$(dirname -- "$file")" && sha256sum --check -- "$(basename -- "$file").sha256") >> "$LOG" 2>&1

@@ -1,5 +1,5 @@
 \set ON_ERROR_STOP on
--- Run as admin after importing input.sql into pm07_v07.
+-- Выполнить под admin после загрузки input.sql в pm07_v07.
 REVOKE CREATE ON SCHEMA public FROM PUBLIC;
 GRANT USAGE ON SCHEMA public TO app_user, readonly;
 GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public TO app_user;

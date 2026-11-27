@@ -1,10 +1,10 @@
-2026-11-17T19:42:03+03:00
+2026-11-27T16:30:34+03:00
 pg_dump -h 127.0.0.1 -p 5432 -U admin -d pm07_v07 -Fc -Z 6 -f backups/manual.dump
 exit=0
 /home/student/pm07/backups/manual.dump
-e0f346d0996ddeef4df6271ba7f9124486f3bcf58d566df8535f7197acb20e79  backups/manual.dump
+4c5054e4efe28569c03e63e38b300dad8e4e2180b67939147a0e6fd844ccc8b4  backups/manual.dump
 ;
-; Archive created at 2026-11-17 19:42:03 MSK
+; Archive created at 2026-11-27 16:30:34 MSK
 ;     dbname: pm07_v07
 ;     TOC Entries: 23
 ;     Compression: gzip
