@@ -1,0 +1,183 @@
+- button "File":
+  - text: File
+- button "Object":
+  - text: Object
+- button "Tools":
+  - text: Tools
+- generic: ❯ ❯
+- button "Help":
+  - text: Help
+- button "Default Workspace":
+- button "Query Tool Workspace":
+- button "PSQL Tool Workspace":
+- generic "Schema Diff Workspace":
+  - button [disabled]:
+- button "Preferences":
+- text: "       : : : : : : : : : : : : : : : : : :"
+- iframe
+- iframe [active] [id="id-query-tool_9564879"]:
+  - button "The session is idle and there is no current transaction.":
+  - button "pm07_v07/readonly@PM07 V07 Salon Ubuntu PG16 2026-11-27":
+    - generic: pm07_v07/readonly@PM07 V07 Salon Ubuntu PG16 2026-11-27
+  - button "New query tool for current connection":
+  - button "Reset layout":
+  - button "Open File":
+  - button "Open in a new tab":
+  - button "Save File":
+  - button "File":
+  - button "Edit":
+  - generic "Sort/Filter":
+    - button [disabled]:
+  - generic "Filter options":
+    - button [disabled]:
+  - combobox [disabled]:
+    - option "No limit" [selected]
+    - option "1000 rows"
+    - option "500 rows"
+    - option "100 rows"
+  - generic "Cancel query":
+    - button [disabled]:
+  - button "Execute script":
+  - button "Execute query":
+  - button "Execute options":
+  - button "Explain":
+  - button "Explain Analyze":
+  - button "Explain Settings":
+  - generic "Commit":
+    - button [disabled]:
+  - generic "Rollback":
+    - button [disabled]:
+  - button "Macros":
+  - button "Help":
+  - generic: ❯
+  - tablist:
+    - tablist:
+      - tab "Query" [selected]:
+        - tab "Query" [selected]:
+          - generic "Query":
+            - generic: Query
+      - tab "Query History":
+        - tab "Query History":
+          - generic "Query History":
+            - generic: Query History
+      - button "Maximise":
+  - tabpanel "Query":
+    - tabpanel:
+      - generic: "1"
+      - generic: "2"
+      - generic: "3"
+      - generic: "4"
+      - textbox:
+        - generic: SELECT 'clients' AS t,
+        - generic: COUNT(*)||'/'||SUM(id)||'/'||SUM(amount) AS checks FROM clients
+        - generic: UNION ALL SELECT 'masters',COUNT(*)||'/'||SUM(id)||'/'||SUM(amount) FROM masters
+        - generic: UNION ALL SELECT 'appointments',COUNT(*)||'/'||SUM(id)||'/'||SUM(amount) FROM appointments;
+  - tablist:
+    - tablist:
+      - tab "Scratch Pad Close" [selected]:
+        - tab "Scratch Pad Close" [selected]:
+          - generic "Scratch Pad":
+            - generic: Scratch Pad
+            - button "Close":
+      - button "Maximise":
+  - tabpanel "Scratch Pad Close":
+    - tabpanel:
+      - textbox "Scratch Pad"
+  - tablist:
+    - tablist:
+      - button "Maximise":
+  - tablist [active]:
+    - tablist:
+      - tab "Data Output" [selected]:
+        - tab "Data Output" [selected]:
+          - generic "Data Output":
+            - generic: Data Output
+      - tab "Messages":
+        - tab "Messages":
+          - generic "Messages":
+            - generic: Messages
+      - tab "Notifications":
+        - tab "Notifications":
+          - generic "Notifications":
+            - generic: Notifications
+      - button:
+      - button "Restore":
+  - tabpanel "Data Output":
+    - tabpanel:
+      - generic "Add row":
+        - button [disabled]:
+      - generic "Copy":
+        - button [disabled]:
+      - button "Copy options":
+      - generic "Paste":
+        - button [disabled]:
+      - button "Paste options":
+      - generic "Delete":
+        - button [disabled]:
+      - generic "Save Data Changes":
+        - button [disabled]:
+      - button "Save results to file":
+      - button "Graph Visualiser":
+      - button "SQL query of data":
+      - generic: "Showing rows: 1 to 3"
+      - button "Edit range":
+      - generic "Show entire range":
+        - button [disabled]:
+      - generic: "Page No:"
+      - textbox
+      - generic: of 1
+      - generic "First Page":
+        - button [disabled]:
+      - generic "Previous Page":
+        - button [disabled]:
+      - generic "Next Page":
+        - button [disabled]:
+      - generic "Last Page":
+        - button [disabled]:
+      - grid:
+        - row "t text checks text":
+          - columnheader
+          - columnheader "t text":
+            - text: t
+            - text: text
+          - columnheader "checks text":
+            - text: checks
+            - text: text
+        - row "1 clients 4/10/100.00":
+          - gridcell "1":
+            - generic: "1"
+          - gridcell "clients"
+          - gridcell "4/10/100.00"
+        - row "2 masters 4/10/100.00":
+          - gridcell "2":
+            - generic: "2"
+          - gridcell "masters"
+          - gridcell "4/10/100.00"
+        - row "3 appointments 4/10/100.00":
+          - gridcell "3":
+            - generic: "3"
+          - gridcell "appointments"
+          - gridcell "4/10/100.00"
+  - generic: "Total rows: 3"
+  - generic: Query complete 00:00:00.121
+  - generic "Select EOL Sequence": CRLF
+  - generic: Ln 4, Col 92
+  - tooltip "Maximise":
+    - generic: Maximise
+- tablist:
+  - tablist:
+    - tab "Welcome Close":
+      - tab "Welcome Close":
+        - generic "Welcome":
+          - generic: Welcome
+          - button "Close":
+    - tab " pm07_v07/readonly@PM07 V07 Salon Ubuntu PG16 2026-11-27* Close" [selected]:
+      - tab " pm07_v07/readonly@PM07 V07 Salon Ubuntu PG16 2026-11-27* Close" [selected]:
+        - generic "Query Tool - pm07_v07/readonly@PM07 V07 Salon Ubuntu PG16 2026-11-27*":
+          - generic: 
+          - generic: pm07_v07/readonly@PM07 V07 Salon Ubuntu PG16 2026-11-27*
+          - button "Close":
+    - button:
+    - button "More":
+- tabpanel " pm07_v07/readonly@PM07 V07 Salon Ubuntu PG16 2026-11-27* Close":
+  - tabpanel

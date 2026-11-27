@@ -1,0 +1,1 @@
+{"Servers": {"1": {"Name": "PM07 V07 Salon Ubuntu PG16 2026-11-27", "Group": "Практика ПМ07", "Host": "pm07db", "Port": 5432, "MaintenanceDB": "pm07_v07", "Username": "readonly", "SSLMode": "prefer", "PassFile": "/var/lib/pgadmin/auth.pgpass", "SavePassword": true}}}

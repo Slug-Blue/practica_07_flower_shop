@@ -1,0 +1,6 @@
+Test copy only: DB=pm07_v07_missing
+pg_dump: error: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "pm07_v07_missing" does not exist
+exit=1
+2026-11-27T16:30:35+03:00 [INFO] START db=pm07_v07_missing user=student pid=236
+2026-11-27T16:30:35+03:00 [ERROR] exit=1 line=17
+2026-11-27T16:30:35+03:00 [ERROR] exit=1 line=17
